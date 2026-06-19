@@ -1,0 +1,11 @@
+{
+  "name": "blockchain-todo-list",
+  "version": "0.0.1-alpha.0.0.0.1-canary",
+  "description": "Decentralized blockchain-based todo list with DAO governance, NFT task ownership, and DeFi staking",
+  "scripts": {
+    "add-todo": "node scripts/mine-transaction.js",
+    "complete-todo": "node scripts/validate-proof-of-work.js",
+    "list-todos": "node scripts/query-blockchain.js",
+    "stake-tokens": "node scripts/stake.js"
+  }
+}
